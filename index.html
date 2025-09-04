@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+
+  <title>Tour Guide - Travel Booking Website</title>
+</head>
+<body>
+  <div id="parent-container">
+
+    <nav>
+<div class="logo">
+ <img src="./asset/images/tour guide.png">
+ </div>
+
+ <div id="hamburger" class="hamburger">
+  <i class="fa-solid fa-bars"></i>
+ </div>
+ 
+     <ul id="nav-bar" class="nav-bar">
+      <li id="close-nav" class="close">
+    <i class="fa-solid fa-xmark"></i>
+        <Li><a href="/" class="active" >Home</a></Li>
+        <Li><a href="about.html" >About Us</a></Li>
+        <Li><a href="#empty" >Popular Destinations</a></Li>
+        <Li><a href="ourparkage.html" >Our Packages</a></Li>
+        <Li><a href="#footer" >Help</a></Li>
+      </ul>
+      <button class="btn" id="siginBtn">Sigin In</button>
+       
+</nav>
+
+<div class="container">
+ <video id="bg-video"  src="asset/iknow.mp4" muted autoplay loop ></video>
+ 
+<div class="video-content">
+<h1 class="video-h1">We Find The Best Tours For You</h1>
+<p class="video-p">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.<br>
+   Velit officia consequat duis enim velit mollit. Exercitation veniam consequat<br>
+    sunt nostrud amet.</p>
+</div>
+
+
+<div class="border-box">
+  <div class="form">
+<h4><i class="fa-solid fa-location-dot"></i>  Location</h4>
+  <input id="location" type="text" placeholder="search for a Destination    |" >
+  </div>
+  
+
+<div class="form">
+   <h4><i class="fa-solid fa-user-group"></i>  Guests</h4>
+  <input id="guests" type="text"  placeholder="How many guests?     |">
+</div>
+<div class="form">
+   <h4><i class="fa-regular fa-calendar-days"></i>  Date</h4>
+  <input id="date" type="text"  placeholder="Pick a date ">
+  <!-- <label>Pick a date</label> -->
+ </div>
+  <button class="search">Search</button>
+</div>
+</div> 
+
+  <div class="snow-h1" data-aos="fade-up"
+     data-aos-anchor-placement="bottom-bottom">
+  <h1 >Explore Popular Cities</h1>
+  <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia<br> consequat duis enim velit mollit</p>
+  </div>
+  <div class="btns">
+  <button id="newyork">New York</button>
+  <button>California</button>
+  <button class="active">Alaska</button>
+  <button>Sidney</button>
+  <button>Dubai</button>
+  <button>London</button>
+  <button>Tokyo</button>
+  <button>Delhi</button>
+  </div>
+  
+<div class="snow-img" >
+ <img src="./asset/images/Rectangle 156.png" alt="snow">
+<div class="box-alaska">
+   <div class="alasbtn">
+
+    <div class="publ">
+  <h1>Alaska</h1>
+  <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor<br> do amet sint. Velit officia consequat duis enim velit mollit.<br> Exercitation veniam consequat sunt nostrud amet.</p>
+  </div>
+
+  <div class="allbtns">
+  <div class="classic">
+    <button ><i class="fa-solid fa-bus"></i> Public Transportations</button>
+  </div>
+  
+  <div class="btnimg">
+    <div class="nature">
+      <button><img src="./asset/nature.svg">   Nature & Adventure</button>
+    </div>
+    <div class="Private">
+    <button><i class="fa-solid fa-taxi"></i>  Private Transportations</button>
+    </div>
+</div>
+
+<div class="busilo">
+<div class="business">
+<button><i class="fa-solid fa-briefcase"></i>  Business Tours</button>
+</div>
+<div class="local">
+<button><img src="./asset/locate.svg">  Local Visit</button>
+</div>
+</div>
+</div>
+</div>
+</div> 
+</div>
+
+ <div id="empty"></div>
+
+<div class="wilderlife">
+
+   <div class="wild">
+    <img src="./asset/Group 194.png">
+   
+  
+   <div class="wildtext">
+  <button class="wildb">Trending Now</button>
+    <h2>Wilderlife of Alaska</h2>
+    <p><i class="fa-solid fa-location-dot"></i>  Alaska, USA | <i class="fa fa-star"></i> <i class="fa fa-star"></i><i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> 4.9 (300 reviews)</p>
+
+    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do</p> <p>amet sint. Velit officia consequat duis enim velit mollit. Exercitation<br> veniam consequat sunt nostrud amet.</p>
+
+    <button class="wildbtn">Book Now</button> 
+    <button class="wildp"><i class="fa-solid fa-heart"></i> </button>
+     <button class="wil"><i class="fa-solid fa-share"></i></button>
+</div>
+</div>
+</div>
+
+ <div class="amet">
+  <h2>Featured Destinations</h2>
+  <div class="amert">
+  <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do<br> amet sint. Velit officia consequat duis enim velit mollit</p>
+  <div class="btt">
+  <button class="bt1" id="carocell"><i class="fa-solid fa-angle-left"></i></button> 
+   <button class="bt2" id="carocel"><i class="fa-solid fa-angle-right"></i></button>
+   </div>
+</div> 
+</div>
+
+<div id="element"></div>
+
+ <div class="mobile">
+  <div class="hotel">
+    <div class="app">
+      <img src="./asset/Group 243.png">
+      </div>
+      
+    
+   <div class="apptext">
+  <h2>Smart City Tour Mobile App</h2>
+  <h4>Available on IOS & Android</h4>
+  <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do</p><p>amet sint. Velit officia consequat duis enim velit mollit. Exercitation</p><p> veniam consequat sunt nostrud amet.</p>
+  <button><i class="fa-brands fa-apple"></i>  Download For IOS</button>
+  <button><i class="fa-brands fa-android"></i> Download For Android</button>
+  </div>
+  </div>
+  </div>
+  
+  <div class="gallery">
+    <h2>From The Gallery</h2>
+    <div class="gallry">
+    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet<br>sint. Velit officia consequat duis enim velit mollit</p>
+    <button>View All Images</button>
+    </div>
+  </div>
+
+<div id="imgview">
+  <div class="imgss">
+  <img src="./asset/Rectangle 148.png">
+  <img src="./asset/Rectangle 149.png">
+  <img src="./asset/Rectangle 150.png">
+  <img src="./asset/Rectangle 151.png">
+  </div>
+  <div class="imgss">
+    <img src="./asset/Rectangle 152.png">
+    <img src="./asset/Rectangle 153.png">
+    <img src="./asset/Rectangle 154.png">
+    <img src="./asset/Rectangle 155.png">
+  </div>
+</div>
+
+<div class="latest">
+    <h2>Latest Stories</h2>
+    <div class="latet">
+    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet<br>sint. Velit officia consequat duis enim velit mollit</p>
+    <button>View All Posts</button>
+    </div>
+  </div>
+
+
+<div class="medical">
+<div class="medication">
+  <img src="./asset/Rectangle 45.png">
+  <div class="medic">
+    <img src="./asset/Ellipse 2.svg">
+  <p> Jackie Moncada</p>
+</div>
+<h3>7 Signs and Symptoms of Iodine Deficiency</h3>
+</div>
+<div class="medication">
+  <img src="./asset/Rectangle 45 (1).png">
+  <div class="medic">
+    <img src="./asset/Ellipse 2.svg">
+  <p> Jackie Moncada</p>
+</div>
+<h3>How to Fix Your Sleep Schedule: 7 Easy Ways</h3>
+</div>
+<div class="medication">
+  <img src="./asset/Rectangle 45 (2).png">
+  <div class="medic">
+  <img src="./asset/Ellipse 2.svg"> 
+  <p>Jackie Moncada</p>
+</div>
+  <h3>10 Proven Health Benefits of Cinnamon</h3>
+</div>
+<div class="medication">
+  <img src="./asset/Rectangle 45 (3).png">
+  <div class="medic">
+    <img src="./asset/Ellipse 2.svg">
+  <p> Jackie Moncada</p>
+</div>
+<h3>11 Health Benefits of Turmeric and Curcumin</h3>
+</div>
+</div>
+
+<div id="footer">
+  <form>
+    <div class="foote">
+  <label>Language</label>
+  <select>
+    <option value="0">English (UK)</option>
+    <option value="1"> Spanish</option>
+    <option value="2"> French</option>
+    <option value="3">German</option>
+    <option value="4"> Italian</option>
+    <option value="5"> Portuguese</option>
+    <option value="6">Mandarin Chinese</option>
+    <option value="7">Japanese</option>
+    <option value="8"> Korean</option>
+    <option value="9">Arabic</option>
+  </select>
+</div>
+   <div class="foote">
+  <label>Currency</label>
+  <select>
+    <option value="0">U.S.Dollar ($)</option>
+    <option value="1">Euro (EUR)</option>
+    <option value="2">Japanese Yen (JPY)</option>
+    <option value="3"> Pound Sterling (GBP)</option>
+    <option value="4"> Chinese Yuan (CNY)</option>
+    <option value="5">Australian Dollar (AUD)</option>
+    <option value="6"> Kenyan Shilling (KES)</option>
+    <option value="7">Canadian Dollar (CAD)</option>
+    <option value="8">Russian Ruble (RUB)</option>
+    <option value="9"> Moroccan Dirham (MAD)</option>
+  </select>
+    </div>
+  </form>
+  
+
+<div class="foot">
+  <h4>Company</h4>
+  <p><a href="about.html" >About Us</a></p>
+  <p><a href="/" >Blog</a></p>
+ <p><a href="/" >Press Room</a></p> 
+  <p><a href="/" >Careers</a></p>
+  
+</div>
+<div class="foot">
+   <h4>Help</h4>
+  <p><a href="/" >Contact Us</a></p>
+  <p><a href="/" >FAQs</a></p>
+  <p><a href="/" >Terms and conditions</a></p>
+ <p><a href="/" >Privacy policy</a></p> 
+  <p><a href="/" >Sitemap</a></p>
+  
+</div>
+<div>
+  <div class="pampay">
+  <h4>Payment methods possible</h4>
+  
+    <img src="./asset/image 28.png">
+    <img src="./asset/image 37.png">
+    <img src="./asset/image 29.png">
+    <img src="./asset/image 31.png">
+    <img src="./asset/image 33.png">
+    </div>
+    <div class="pampa">
+    <img src="./asset/image 34.png">
+    <img src="./asset/image 35.png">
+    <img src="./asset/image 36.png">
+    <img src="./asset/image 27.png">
+    <img src="./asset/image 30.png">
+  </div>
+  <div class="becom">
+    <h4>Company</h4>
+    <p>Become a Tour guide for Us</p>
+  </div>
+</div>
+</div>
+
+<div class="finish">
+  
+<p>Copyright 2021 Tour Guide. All Rights Reserved</p>
+<div class="final">
+    <img src="./asset/Group 87.svg"/>
+    <img src="./asset/Group 88.svg"/>
+    <img src="./asset/Group 89.svg"/>
+    <img src="./asset/Group 90.svg"/>
+</div>
+</div>
+
+  
+</div>
+  <div id="signin" >
+
+    <i id="iconClose" class="fa-solid fa-xmark"></i>
+    <h2>Sign In </h2>
+    
+    <form id="sinput">
+    <input id="name" type="text" placeholder="Name" />
+  
+    <input id="email" type="email" placeholder="Email" />
+    <input id="Password" type="password" placeholder="password"/>
+     <p id="errorMessage"></p>
+    <button id="toLog">Sign In</button>
+    </form>
+   
+<div class="sign"> 
+  <p>Already have an Account?  <a href="#login" >Log In</a></p>
+  
+</div>
+  
+    <p>or</p>
+    <div class="sigin">
+    <img class="google-icon" src="./asset/google.png">
+    <p>sign in with Google</p>
+  </div>
+</div>
+
+
+  <div id="login">
+    <i id="iconCloses" class="fa-solid fa-xmark"></i>
+    <h2>LOGIN </h2>
+      <form id="required-details">
+    <label>Email</label>
+    <input type="email" required/>
+    <label>Password</label>
+    <input type="password" required />
+        <p id="errMessage"></p>
+    <button id="toSign">LOGIN</button>
+    </form>
+    <P>forgot password?</P>
+    <p>or</p>
+    <div class="deicons">
+    <img class="google-icon" src="./asset/google.png">
+    <img src="./asset/Group 87.svg">
+    <img src="./asset/Group 88.svg">
+    </div>
+    <p>Need an account? <a href="#required-details" >Sign In</a></p>
+  </div>
+
+
+  <script src="js/main.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- <script src="https://unpkg.com/aos@2.3.1/dist/aos.css"></script> -->
+  <script>
+  AOS.init();
+</script>
+
+</body>
+</html>

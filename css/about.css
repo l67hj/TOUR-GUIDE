@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   scroll-behavior: smooth;
+    transition: 0.4s ease;
+ }
+#parent-container{
+  width: 100%;
+}
+.logo img{
+  width: 150px;
+}
+#parent-container nav{
+   display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  z-index: 2;
+  width: 100%;
+  position: fixed;  
+} 
+nav{
+background-color: rgba(211, 205, 205, 0.45);
+}
+nav .nav-bar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 2 ;
+  margin-left: 300px;
+}
+.hamburger{
+  display: none;
+}
+.close{
+  display: none;
+}
+.nav-bar li{
+list-style: none;
+}
+.nav-bar li a{
+  text-decoration: none;
+  padding: 0px 20px;
+  color: white;
+  font-family: mulish;
+}
+.nav-bar :hover{
+  color: #affff0;
+}
+.nav-bar .active{
+  color: #affff0;
+}
+.btn{
+background-color: #ffda32;
+border: none;
+border-radius: 3px;
+width: 95px;
+height: 40px;
+color: #1c2b38;
+font-family: mulish;
+font-weight: bold;
+}
+.btn:hover{
+ background-color: #e4b613;
+} 
+.container{
+  background-image: url(../asset/images/unsplash_rjfOdiB7k-E.png);
+  width: 100%;
+  height: 100vh;
+   background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.bg-container{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+ padding: 280px;
+} 
+.bg-container h1{
+  font-family: mulish;
+  color: white;
+  font-weight: bolder;
+  font-size: 50px;
+}
+.bg-container p{
+  color: white;
+  font-family: mulish;
+  margin: 30px;
+  font-size: 15px;
+}
+#icrons{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin: 90px 0px;
+  
+}
+.icons:hover{
+  transform: translateY(-15px);
+  background-color: #affff0;
+}
+.icons{
+  border: 1px solid #f4f4f5;
+  border-radius: 5px;
+  padding: 5px 30px;
+}
+.icons img{
+  align-items: center;
+  padding: 50px 80px 10px 100px;
+}
+.icons h2{
+color: #13253f;
+font-family: volkhov;
+font-weight: bold;
+text-align: center;
+padding: 10px 0px;
+font-size: 30px;
+}
+.icons p{
+  text-align: center;
+  color: #495560;
+  font-family: mulish;
+}
+.lorem-cont{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.lorem-img img{
+width: 400px;
+}
+.lorem img{
+  width: 70px;
+}
+.lorem p{
+  color: #495560;
+  padding: 40px 0px;
+  font-family: mulish;
+}
+.lorem h2{
+  color: #13253f;
+  font-family: volkhov;
+  font-weight: bold;
+}
+.lorem span{
+  color: #495560;
+  font-size: 10px;
+  font-family: mulish;
+}
+.continent{
+  background-image: url(../asset/images/unsplash_okVXy9tG3KY.png);
+  width: 100%;
+  height: 90vh;
+   background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 90px;
+}
+.continent{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+.groupcont{
+  display: flex;
+  flex-direction: row;
+}
+.group{
+padding: 0px 20px;
+}
+.group img{
+  width: 90px;
+}
+.groupy h2{
+  color: white;
+  font-family: mulish;
+  font-weight: bold;
+  padding: 10px;
+  font-size: 30px;
+}
+.groupy p{
+  color: white;
+  font-family: mulish;
+}
+.gallery{
+  margin-top: 100px;
+  text-align: center;
+}
+.gallery p{
+  color: #495560;
+  font-family: mulish;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 5px 0px;
+}
+.gallery h1{
+  color: #13253f;
+  font-family: volkhov;
+  font-weight: bold;
+}
+#contimg{
+display: flex;
+flex-direction: row;
+justify-content: center;
+margin-top: 50px;
+}
+#contimg img:hover{
+  transform: scale(1.1);
+}
+#contimg img{
+  width: 470px;
+}
+#contim{
+margin: 0px 20px;
+}
+#contim img{
+width: 730px;
+}
+#conimg{
+  display: flex;
+  flex-direction: row;
+  margin: 10px 10px 0px 1px;
+  justify-content: space-between;
+}
+#conimg img{
+  width: 350px;
+}
+.subscrib{
+  background-image: url(../asset/images/unsplash_TejFa7VW5e4.png);
+  width: 100%;
+  height: 90vh;
+   background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 50px;
+}
+.subscrib{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.subsub h1{
+ color: white; 
+ font-family: volkhov;
+ font-weight: bold;
+ padding: 100px 0px 15px 0px;
+ font-size: 50px;
+}
+.subsub p{
+  text-align: center;
+  color: white;
+  font-family: mulish;
+  font-size: 20px;
+  margin-bottom: 90px;
+}
+.subbtn input{
+  border-radius: 30px;
+  border: none;
+  background-color: #f4f4f5;
+  outline: none;
+  padding: 18px;
+  width: 551px;
+  align-items: center;
+  font-size: 15px;
+}
+.subbtn button{
+position: absolute;
+left: 55%;
+
+background-color: #495560;
+border: none;
+border-radius: 30px;
+padding: 12px 30px;
+margin: 5px;
+font-family: mulish;
+font-weight: bold;
+color: white;
+font-size: 15px;
+}
+.subbtn button:hover{
+  background-color: #384149;
+}
+#footer{
+  margin-top: 30px;
+  background-color: #13253f;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.foote{
+ display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+} 
+.foote label{
+color: #e8eaeb;
+font-family: mulish;
+font-size: 16px;
+margin-bottom: 10px;
+}
+.foote select{
+  border-radius: 3px;
+  border: 1px solid #f9fdff ;
+  background-color: #13253f;
+  font-family: mulish;
+color: #e8eaeb;
+ padding: 15px;
+}
+.curren label{
+color: #e8eaeb;
+font-family: mulish;
+margin-left: 90px;
+font-size: 16px;
+}
+.foot{
+  display: flex;
+  flex-direction: column;
+   margin: 15px;
+  font-family: mulish;
+  font-size: 15px;
+  color: #e8eaeb;
+} 
+.foot p{
+  padding: 5px;
+  font-size: 12px;
+}
+.foot p a{
+  text-decoration: none;
+  color: #e8eaeb;
+}
+.pampay h4{
+  padding: 15px 0px;
+  color: #f9fdff;
+  font-family: mulish;
+  margin-top: 20px;
+}
+.pampay img{
+   height: 50px;
+  width: 70px;
+}
+.pampa img{
+ height: 50px;
+  width: 70px;
+  margin-top: 5px;
+}
+.becom h4{
+  color: #e8eaeb;
+  padding: 8px;
+  font-family: mulish;
+}
+.becom p{
+  font-size: 15px;
+  color: #e8eaeb;
+  padding: 5px 0px  50px 5px;
+}
+.finish{
+  background-color: #000c1de5;
+  width: 100%;
+  height: 50px;
+  color: #e8eaeb;
+  font-family: mulish;
+   display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.final{
+ width: 25px;
+ height: 25px;
+ display: flex;
+ gap: 10px;
+}

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="css/profile.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <title>Tour Guide - Travel Booking Website</title>
+</head>
+<body>
+  <div id="profile-container" class="profile-container">
+
+    <nav>
+<div class="logo">
+ <img src="./asset/tour guide (1).png">
+ </div>
+
+ <div id="hamburger" class="hamburger">
+  <i class="fa-solid fa-bars"></i>
+ </div>
+ 
+     <ul id="nav-bar" class="nav-bar">
+      <li id="close-nav" class="close">
+    <i class="fa-solid fa-xmark"></i> </li>
+
+        <li><a href="/" >Home</a></li>
+        <li><a href="about.html" >About Us</a></Li>
+        <li><a href="#foods" >Popular Destinations</a></li>
+        <li><a href="ourparkage.html" >Our Packages</a></li>
+        <li><a href="#footer" >Help</a></li>
+      </ul>
+      <button class="btn">Sign In</button>
+      
+</nav>
+
+<div class="profile">
+  <h2>My Profile</h2>
+  <p>Home/My Profile</p>
+</div>
+
+<div class="bg-container">
+  <div class="img">
+ 
+  </div>
+    <div class="img-infor">
+      <div class="profile-picture">
+       <img id="profile-pic" src="./asset/images/profile-img.png" >
+       <input type="file" id="file-input" accept="image/*">
+       <button id="change-pic"><i class="fa-solid fa-pen"></i></button>
+       <div class="profile-details">
+        <h2 id="profile-name">Hi, abdulganiu Rukayat</h2>
+        <div class="profile-data">
+          <div class="location-dot">
+          <i class="fa-solid fa-location-dot"></i>
+        <p id="profile-location">Location</p>
+        </div>
+        <div class="calender-day">
+        <i class="fa-regular fa-calendar-days"></i>
+        <p id="profile-date">Birthday</p>
+        </div>
+        </div>
+      </div>
+</div>
+      <button id="active" >Profile Informations</button>
+      <button id="information" >Booking History</button>
+      <button>Newsletter Subscription</button>
+      <button>Manage notifications</button>
+      </div>
+       
+        <form id="form">
+              <h2>Personal Information</h2>
+          <label>Name:</label>
+          <input id="name" type="text"/>
+          <label>Date of Birth</label>
+          <input id="dateOfBirth" type="date"/>
+          <label>Phone</label>
+          <input id="Phone" type="number"/>
+          <label>Location</label>
+          <input id="location" type="text"/>
+          <p id="paraError"></p>
+            <button id="saveBtn1">Save</button>
+              <h3>Security</h3>
+          
+             <label>Email Address</label>
+             <input id="email" type="email"/>
+             <label>Password</label>
+             <input id="password" type="password"/>
+             <label>Confirm Password</label>
+             <input id="ConfirmPass" type="password"/>
+             <p id="paraError"></p>
+             <button id="saveBtn2">Save</button>
+          </form>
+        
+      </div>
+    
+
+
+<div id="footer">
+  <form>
+    <div class="foote">
+  <label>Language</label>
+  <select>
+    <option value="0">English (UK)</option>
+    <option value="1"> Spanish</option>
+    <option value="2"> French</option>
+    <option value="3">German</option>
+    <option value="4"> Italian</option>
+    <option value="5"> Portuguese</option>
+    <option value="6">Mandarin Chinese</option>
+    <option value="7">Japanese</option>
+    <option value="8"> Korean</option>
+    <option value="9">Arabic</option>
+  </select>
+</div>
+   <div class="foote">
+  <label>Currency</label>
+  <select>
+    <option value="0">U.S.Dollar ($)</option>
+    <option value="1">Euro (EUR)</option>
+    <option value="2">Japanese Yen (JPY)</option>
+    <option value="3"> Pound Sterling (GBP)</option>
+    <option value="4"> Chinese Yuan (CNY)</option>
+    <option value="5">Australian Dollar (AUD)</option>
+    <option value="6"> Kenyan Shilling (KES)</option>
+    <option value="7">Canadian Dollar (CAD)</option>
+    <option value="8">Russian Ruble (RUB)</option>
+    <option value="9"> Moroccan Dirham (MAD)</option>
+  </select>
+    </div>
+  </form>
+  
+
+<div class="foot">
+  <h4>Company</h4>
+  <p><a href="about.html" >About Us</a></p>
+  <p><a href="/" >Blog</a></p>
+ <p><a href="/" >Press Room</a></p> 
+  <p><a href="/" >Careers</a></p>
+  
+</div>
+<div class="foot">
+   <h4>Help</h4>
+  <p><a href="/" >Contact Us</a></p>
+  <p><a href="/" >FAQs</a></p>
+  <p><a href="/" >Terms and conditions</a></p>
+ <p><a href="/" >Privacy policy</a></p> 
+  <p><a href="/" >Sitemap</a></p>
+  
+</div>
+<div>
+  <div class="pampay">
+  <h4>Payment methods possible</h4>
+  
+    <img src="./asset/image 28.png">
+    <img src="./asset/image 37.png">
+    <img src="./asset/image 29.png">
+    <img src="./asset/image 31.png">
+    <img src="./asset/image 33.png">
+    </div>
+    <div class="pampa">
+    <img src="./asset/image 34.png">
+    <img src="./asset/image 35.png">
+    <img src="./asset/image 36.png">
+    <img src="./asset/image 27.png">
+    <img src="./asset/image 30.png">
+  </div>
+  <div class="becom">
+    <h4>Company</h4>
+    <p>Become a Tour guide for Us</p>
+  </div>
+</div>
+</div>
+
+<div class="finish">
+  
+<p>Copyright 2021 Tour Guide. All Rights Reserved</p>
+<div class="final">
+    <img src="./asset/Group 87.svg"/>
+    <img src="./asset/Group 88.svg"/>
+    <img src="./asset/Group 89.svg"/>
+    <img src="./asset/Group 90.svg"/>
+</div>
+</div>
+
+  </div>
+
+  
+    <div class="table-container" id="table-container">
+      <table>
+        <thead>
+          <tr>
+              <th>Name</th>
+              <th>Email Address</th>
+            <th>Booking Date</th>
+            <th>Phone No</th>
+            <th>Location</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>4<sup>th</sup> july, 2025</td>
+              <td>08130658164</td>
+               <td>Canada</td>
+                <td>$500,000.00</td>
+          </tr>
+          <tr>
+            <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+            <!-- <td>marvelous</td> -->
+              <td>6<sup>th</sup> sept, 2025</td>
+              <td>09030658469</td>
+               <td>Dubai</td>
+                <td>$400,000.00</td>
+          </tr>
+          <tr>
+            <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+            <!-- <td>david</td> 
+             <td>davidggg@gmail.com</td>-->
+              <td>10<sup>th</sup> oct, 2025</td>
+              <td>08140382644</td>
+               <td>London</td>
+                <td>$800,000.00</td>
+          </tr>
+          <tr>
+            <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+            <!-- <td>mr ade</td>
+             
+             <td>moradeyo@gmail.com</td>-->
+              <td>28<sup>th</sup> Aug, 2025</td>
+              <td>08130234567</td>
+               <td>America</td>
+                <td>$1,000,000.00</td>
+          </tr>
+          <tr>
+            <!-- <td>mr sam</td>
+             <td>jacobaina@gmail.com</td> -->
+             <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>9<sup>th</sup> nov, 2025</td>
+              <td>0804939201023</td>
+               <td>U S A</td>
+                <td>$700,000.00</td>
+          </tr>
+          <tr>
+            <!-- <td>Odunayo</td>
+             <td>slick@gmail.com</td> -->
+             <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>30<sup>th</sup> Dec, 2025</td>
+              <td>09156758345</td>
+               <td>Paris</td>
+                <td>$900,000.00</td>
+          </tr>
+          <tr>
+            <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>4<sup>th</sup> july, 2025</td>
+              <td>08130658164</td>
+               <td>Canada</td>
+                <td>$500,000.00</td>
+          </tr>
+          <tr>
+            <!-- <td>marvelous</td>
+             <td>marvelousrhose@gmail.com</td> -->
+             <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>6<sup>th</sup> sept, 2025</td>
+              <td>09030658469</td>
+               <td>Dubai</td>
+                <td>$400,000.00</td>
+          </tr>
+          <tr>
+            <!-- <td>david</td>
+             <td>davidggg@gmail.com</td> -->
+             <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>10<sup>th</sup> oct, 2025</td>
+              <td>08140382644</td>
+               <td>London</td>
+                <td>$800,000.00</td>
+          </tr>
+          <tr>
+            <!-- <td>mr ade</td>
+             <td>moradeyo@gmail.com</td> -->
+             <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>8<sup>th</sup> Aug, 2025</td>
+              <td>08130234567</td>
+               <td>America</td>
+                <td>$1,000,000.00</td>
+          </tr>
+          <tr>
+            <!-- <td>mr sam</td>
+             <td>jacobaina@gmail.com</td> -->
+             <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>9<sup>th</sup> nov, 2025</td>
+              <td>0804939201023</td>
+               <td>U S A</td>
+                <td>$700,000.00</td>
+          </tr>
+          <tr>
+            <!-- <td>Odunayo</td>
+             <td>slick@gmail.com</td> -->
+             <td>miss bako</td>
+             <td>abdulganiurukayat0808@gmail.com</td>
+              <td>30<sup>th</sup> Dec, 2025</td>
+              <td>09156758345</td>
+               <td>Paris</td>
+                <td>$900,000.00</td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+
+
+
+
+  </div>
+  <script src="./js/profile.js"></script>
+</body> 
+</html>
